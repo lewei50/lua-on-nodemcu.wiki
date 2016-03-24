@@ -4,5 +4,6 @@
 *.lua为项目源文件
 BIN目录下的文件为包含上面所有源文件和20150704版本的nodemcu固件，直接刷入此固件即可运行。
 
-刷入方法：（待补充）
-
+刷入方法参考视频的后半部分：
+export and import bin on esp8266—在线播放—优酷网，视频高清在线观看
+http://v.youku.com/v_show/id_XMTQ3NjczNDk5Ng==.html?from=y1.7-1.2
